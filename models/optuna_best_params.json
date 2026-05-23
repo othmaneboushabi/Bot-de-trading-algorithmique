@@ -1,0 +1,62 @@
+{
+  "BULLISH": {
+    "best_params": {
+      "n_estimators": 499,
+      "max_depth": 4,
+      "learning_rate": 0.018539688883576436,
+      "subsample": 0.7156788402083388,
+      "colsample_bytree": 0.9525431351982494,
+      "min_child_weight": 23,
+      "gamma": 0.41407181985764135,
+      "reg_alpha": 0.88369887414285,
+      "reg_lambda": 0.6441676114180493
+    },
+    "n_trades": 26184,
+    "tuned": true
+  },
+  "BEARISH": {
+    "best_params": {
+      "n_estimators": 130,
+      "max_depth": 4,
+      "learning_rate": 0.013020055782364665,
+      "subsample": 0.9103040514530856,
+      "colsample_bytree": 0.6805412263759015,
+      "min_child_weight": 27,
+      "gamma": 0.12170224645489663,
+      "reg_alpha": 0.5827716914856403,
+      "reg_lambda": 2.4123842104917665
+    },
+    "n_trades": 31506,
+    "tuned": true
+  },
+  "RANGE": {
+    "best_params": {
+      "n_estimators": 444,
+      "max_depth": 5,
+      "learning_rate": 0.06805589414101257,
+      "subsample": 0.5922186144771644,
+      "colsample_bytree": 0.5645966001961715,
+      "min_child_weight": 16,
+      "gamma": 0.15155824570350573,
+      "reg_alpha": 0.3627503832921113,
+      "reg_lambda": 1.9214763253018226
+    },
+    "n_trades": 6897,
+    "tuned": true
+  },
+  "EXPLOSION": {
+    "best_params": {
+      "n_estimators": 437,
+      "max_depth": 7,
+      "learning_rate": 0.06419869730993814,
+      "subsample": 0.8546077731297261,
+      "colsample_bytree": 0.9745820320227723,
+      "min_child_weight": 5,
+      "gamma": 0.19518078386453488,
+      "reg_alpha": 0.017602206205116655,
+      "reg_lambda": 3.721863923706022
+    },
+    "n_trades": 4603,
+    "tuned": true
+  }
+}

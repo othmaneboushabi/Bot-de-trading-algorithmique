@@ -1,0 +1,26 @@
+{
+  "BULLISH": {
+    "wr_oos": 69.4,
+    "n_train": 26223,
+    "n_test": 568,
+    "date": "2026-05-23"
+  },
+  "BEARISH": {
+    "wr_oos": 58.3,
+    "n_train": 31574,
+    "n_test": 557,
+    "date": "2026-05-23"
+  },
+  "RANGE": {
+    "wr_oos": 70.6,
+    "n_train": 6899,
+    "n_test": 110,
+    "date": "2026-05-23"
+  },
+  "EXPLOSION": {
+    "wr_oos": 0,
+    "n_train": 4605,
+    "n_test": 69,
+    "date": "2026-05-23"
+  }
+}

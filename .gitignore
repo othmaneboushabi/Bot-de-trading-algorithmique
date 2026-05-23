@@ -1,0 +1,27 @@
+﻿# Data — trop volumineux
+data/raw/nasdaq_combined_full.csv
+data/raw/nasdaq_features.csv
+data/raw/nasdaq_features_v2.csv
+data/raw/nasdaq_clean.csv
+
+# Logs
+logs/
+
+# Models backup
+models/backup/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Venv
+venv/
+
+# MT5 data
+data/mt5/
+
+# Fichiers temporaires
+*.tmp
+*.log

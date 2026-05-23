@@ -1,0 +1,30 @@
+{
+  "BULLISH": {
+    "wr_wf": 63.74,
+    "wr_2026": 71.03,
+    "n_2026": 214,
+    "n_trades": 26791,
+    "retrain": false
+  },
+  "BEARISH": {
+    "wr_wf": 57.82,
+    "wr_2026": 57.75,
+    "n_2026": 142,
+    "n_trades": 32131,
+    "retrain": false
+  },
+  "RANGE": {
+    "wr_wf": 52.53,
+    "wr_2026": 70.27,
+    "n_2026": 37,
+    "n_trades": 7009,
+    "retrain": false
+  },
+  "EXPLOSION": {
+    "wr_wf": 76.53,
+    "wr_2026": 91.84,
+    "n_2026": 49,
+    "n_trades": 4674,
+    "retrain": false
+  }
+}
